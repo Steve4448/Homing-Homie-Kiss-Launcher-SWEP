@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$basetexture" "weapons/vetes/v_homie_kiss"
+    "$vertexcolor" "1"
+    "$vertexalpha" "1"
+}
